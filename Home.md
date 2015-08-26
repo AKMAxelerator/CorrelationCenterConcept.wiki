@@ -51,3 +51,5 @@ https://youtu.be/uPRc2UPM1ow - Встреча по проекту Correlation Ce
 https://vk.com/video?gid=100024189 - Видеозаписи Correlation Center
 https://www.youtube.com/user/BetterMeans/videos
 https://better.boon.gl/welcome
+https://github.com/mockdeep/better - Репозиторий беттера актуальный
+http://www.twitch.tv/drakonard/popout - Видеотрансляция
