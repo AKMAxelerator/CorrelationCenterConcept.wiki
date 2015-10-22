@@ -2,7 +2,6 @@ Correlation Center
 
 Welcome to the CorrelationCenterConcept wiki!
 
-Константин Дьяченко
 Друзья, кто готов принять участие в разработке ресурсо-экономической платформы для управления хозяйством на любом уровне от огорода до планеты? Если интересно - обязательно напишите в личку, запишу вас для просмотра (на трансляцию) или для участия (через скайп, cloud9, github).
 
 
@@ -12,9 +11,6 @@ https://github.com/AKMAxelerator/CorrelationCenterConcept
 https://ide.c9.io/akmaxelerator/fobos
 https://fobos-akmaxelerator.c9.io/
 https://better.boon.gl/projects/68/dashboard
-
-
-
 
 
 https://github.com/bettermeans/bettermeans
